@@ -1,0 +1,6 @@
+{
+  "name": "DartGate — Flutter Auth & API Studio",
+  "description": "Interactive Flutter login window with REST API integration, Firebase authentication, Firestore RBAC database authorization, and exportable Dart source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
